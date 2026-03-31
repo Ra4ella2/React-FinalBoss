@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephant\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|solutionrelative:bigelephant\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephant\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|solutionrelative:bigelephant\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99781B8B-8406-41BE-BF2F-8DC0196C6107}|BigElephantTest\\BigElephantTest.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephanttest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99781B8B-8406-41BE-BF2F-8DC0196C6107}|BigElephantTest\\BigElephantTest.csproj|solutionrelative:bigelephanttest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99781B8B-8406-41BE-BF2F-8DC0196C6107}|BigElephantTest\\BigElephantTest.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephanttest\\helps\\testdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99781B8B-8406-41BE-BF2F-8DC0196C6107}|BigElephantTest\\BigElephantTest.csproj|solutionrelative:bigelephanttest\\helps\\testdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephant\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|solutionrelative:bigelephant\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephant\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|solutionrelative:bigelephant\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephant\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|solutionrelative:bigelephant\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephant\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|solutionrelative:bigelephant\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephant\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|solutionrelative:bigelephant\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephant\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|solutionrelative:bigelephant\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephant\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|solutionrelative:bigelephant\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|e:\\\u0448\u0430\u0433 \u0441\u0432\u0435\u0442\u043B\u044B\u0439 \u002B \u0440\u0443\u0441\u043B\u0430\u043D\\c# asp\\finalprojectaspcoreapi\\bigelephant\\models\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C90A47-37B1-4501-9F2F-65EF7C3A6AB4}|BigElephant\\BigElephant.csproj|solutionrelative:bigelephant\\models\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 423,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestDbContextFactory.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephantTest\\Helps\\TestDbContextFactory.cs",
+              "RelativeDocumentMoniker": "BigElephantTest\\Helps\\TestDbContextFactory.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephantTest\\Helps\\TestDbContextFactory.cs",
+              "RelativeToolTip": "BigElephantTest\\Helps\\TestDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T16:54:20.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephantTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "BigElephantTest\\UnitTest1.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephantTest\\UnitTest1.cs",
+              "RelativeToolTip": "BigElephantTest\\UnitTest1.cs",
+              "ViewState": "AgIAAEkBAAAAAAAAAAAswFsBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T16:29:06.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "BigElephant\\Controllers\\UserController.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Controllers\\UserController.cs",
+              "RelativeToolTip": "BigElephant\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAUwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T11:01:59.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "BigElephant\\Controllers\\AdminController.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "BigElephant\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAqwEwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T17:51:04.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "BigElephant\\Models\\OrderStatus.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\OrderStatus.cs",
+              "RelativeToolTip": "BigElephant\\Models\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T21:21:26.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "BigElephant\\Models\\OrderItem.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\OrderItem.cs",
+              "RelativeToolTip": "BigElephant\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T21:21:02.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "BigElephant\\Models\\Order.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\Order.cs",
+              "RelativeToolTip": "BigElephant\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T21:20:45.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "BigElephant\\Models\\Product.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\Product.cs",
+              "RelativeToolTip": "BigElephant\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T21:20:26.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Program.cs",
+              "RelativeDocumentMoniker": "BigElephant\\Program.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Program.cs",
+              "RelativeToolTip": "BigElephant\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwCcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T17:18:45.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "BigElephant\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "BigElephant\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAiwD0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T17:18:10.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\LoginDto.cs",
+              "RelativeDocumentMoniker": "BigElephant\\Models\\LoginDto.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\LoginDto.cs",
+              "RelativeToolTip": "BigElephant\\Models\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T17:09:07.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "BigElephant\\Models\\RegisterDto.cs",
+              "ToolTip": "E:\\\u0428\u0430\u0433 \u0421\u0412\u0415\u0422\u041B\u042B\u0419 \u002B \u0420\u0423\u0421\u041B\u0410\u041D\\C# ASP\\FinalProjectAspCoreApi\\BigElephant\\Models\\RegisterDto.cs",
+              "RelativeToolTip": "BigElephant\\Models\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T17:08:37.579Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

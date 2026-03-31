@@ -1,0 +1,464 @@
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\CoverletSourceRootsMapping_BigElephantTest
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\testhost.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\BigElephant.deps.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\BigElephant.runtimeconfig.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\appsettings.Development.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\appsettings.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\BigElephant.staticwebassets.endpoints.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\BigElephant.exe
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\testhost.exe
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\xunit.runner.visualstudio.dotnetcore.testadapter.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\xunit.runner.reporters.netcoreapp10.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\xunit.runner.utility.netcoreapp10.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\BigElephantTest.deps.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\BigElephantTest.runtimeconfig.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\BigElephantTest.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\BigElephantTest.pdb
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Azure.Core.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Azure.Identity.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\NuGet.Frameworks.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\xunit.abstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\xunit.assert.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\xunit.core.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\xunit.execution.dotnet.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\BigElephant.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\bin\Debug\net8.0\BigElephant.pdb
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\obj\Debug\net8.0\BigElephantTest.csproj.AssemblyReference.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\obj\Debug\net8.0\BigElephantTest.GeneratedMSBuildEditorConfig.editorconfig
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\obj\Debug\net8.0\BigElephantTest.AssemblyInfoInputs.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\obj\Debug\net8.0\BigElephantTest.AssemblyInfo.cs
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\obj\Debug\net8.0\BigElephantTest.csproj.CoreCompileInputs.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\obj\Debug\net8.0\BigEleph.8F9A1100.Up2Date
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\obj\Debug\net8.0\BigElephantTest.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\obj\Debug\net8.0\refint\BigElephantTest.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\obj\Debug\net8.0\BigElephantTest.pdb
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\obj\Debug\net8.0\BigElephantTest.genruntimeconfig.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\FinalProjectAspCoreApi\BigElephantTest\obj\Debug\net8.0\ref\BigElephantTest.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\CoverletSourceRootsMapping_BigElephantTest
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\appsettings.Development.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\appsettings.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.staticwebassets.endpoints.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\testhost.exe
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\testhost.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.runner.visualstudio.dotnetcore.testadapter.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.runner.reporters.netcoreapp10.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.runner.utility.netcoreapp10.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.deps.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.runtimeconfig.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.exe
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephantTest.deps.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephantTest.runtimeconfig.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephantTest.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephantTest.pdb
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Azure.Core.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Azure.Identity.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\NuGet.Frameworks.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.abstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.assert.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.core.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.execution.dotnet.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.pdb
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.csproj.AssemblyReference.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.GeneratedMSBuildEditorConfig.editorconfig
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.AssemblyInfoInputs.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.AssemblyInfo.cs
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.csproj.CoreCompileInputs.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.sourcelink.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigEleph.8F9A1100.Up2Date
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\refint\BigElephantTest.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.pdb
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.genruntimeconfig.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\ref\BigElephantTest.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Castle.Core.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\C# ASP\Git_FinalProject\Final_Project_ASP_Core_API\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Moq.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\CoverletSourceRootsMapping_BigElephantTest
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\appsettings.Development.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\appsettings.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.staticwebassets.endpoints.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\testhost.exe
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\testhost.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.runner.visualstudio.dotnetcore.testadapter.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.runner.reporters.netcoreapp10.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.runner.utility.netcoreapp10.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.deps.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.runtimeconfig.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.exe
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephantTest.deps.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephantTest.runtimeconfig.json
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephantTest.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephantTest.pdb
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Azure.Core.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Azure.Identity.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Castle.Core.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Moq.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\NuGet.Frameworks.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.abstractions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.assert.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.core.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\xunit.execution.dotnet.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\bin\Debug\net8.0\BigElephant.pdb
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.csproj.AssemblyReference.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.GeneratedMSBuildEditorConfig.editorconfig
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.AssemblyInfoInputs.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.AssemblyInfo.cs
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.csproj.CoreCompileInputs.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigEleph.8F9A1100.Up2Date
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\refint\BigElephantTest.dll
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.pdb
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\BigElephantTest.genruntimeconfig.cache
+E:\Шаг СВЕТЛЫЙ + РУСЛАН\REACT\FinalProject\FinalProjectAspCoreApi - GitVersion\BigElephantTest\obj\Debug\net8.0\ref\BigElephantTest.dll
